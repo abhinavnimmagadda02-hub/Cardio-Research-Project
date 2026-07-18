@@ -16,7 +16,9 @@ This folder contains an in-silico siRNA candidate screen for human angiotensinog
 - `data/AGT_NM_001384479.1_CDS.fasta`: coding sequence used for candidate generation
 - `results/top10_sirna_candidates.csv`: top 10 candidate siRNA guide sequences and feature values
 - `scripts/rank_agt_sirna.js`: reproducible no-dependency scoring script
+- `scripts/plot_gc_content_histogram.py`: GC-content distribution plot for AGT 21-nt candidate sites
 - `scripts/analyze_secondary_structure.py`: ViennaRNA folding, interaction, and target-accessibility analysis
+- `results/gc_content_histogram.png`: GC-content histogram for all AGT 21-nt windows and the eligible ranked pool
 - `results/secondary_structure_summary.csv`: per-candidate structural metrics
 - `results/pairwise_secondary_structure_interactions.csv`: all guide/passenger pair predictions
 - `results/secondary_structure_analysis.png`: structural-risk summary and pairwise heatmap
